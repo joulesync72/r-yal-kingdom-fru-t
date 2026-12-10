@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RYal Kingdom Fru T</string>
+
+    <string name="splash_tagline">ROYAL ORCHARD SURVEY</string>
+    <string name="splash_loading">LOADING…</string>
+
+    <string name="menu_tagline">READ THE WIND · NAME THE FRUIT</string>
+    <string name="menu_hint">TWO BEARINGS FROM TWO FAR PLOTS CROSS ON THE TREE</string>
+
+    <string name="play">PLAY</string>
+    <string name="rules">RULES</string>
+    <string name="settings">SETTINGS</string>
+    <string name="go">GO</string>
+    <string name="mark_fruit">MARK FRUIT</string>
+    <string name="cancel">CANCEL</string>
+    <string name="notebook">FIELD LOG</string>
+    <string name="close">CLOSE</string>
+    <string name="resume">RESUME</string>
+    <string name="menu">MENU</string>
+    <string name="play_again">PLAY AGAIN</string>
+
+    <string name="orchard_label">ORCHARD %1$d</string>
+    <string name="fruits_left">%1$d OF 5 NAMED</string>
+    <string name="selected_plot">PLOT %1$s SELECTED</string>
+    <string name="pick_plot">PICK A PLOT TO WALK THERE</string>
+    <string name="no_reading">NO BEARING RECORDED YET</string>
+    <string name="disabled_state">DISABLED</string>
+
+    <string name="stat_wind">WIND</string>
+    <string name="stat_charges">CHARGES</string>
+    <string name="stat_strikes">STRIKES</string>
+    <string name="stat_best_score">BEST SCORE</string>
+    <string name="stat_orchards">ORCHARDS CLEARED</string>
+    <string name="stat_best_streak">BEST STREAK</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_readings">READINGS USED</string>
+
+    <string name="charges_value">%1$d / %2$d</string>
+    <string name="strikes_state">STRIKES %1$d OF 3</string>
+    <string name="wind_value">%1$s · %2$s DEG</string>
+    <string name="bearing_degrees">%1$d DEG</string>
+    <string name="entry_line">%1$s · %2$s · %3$s</string>
+
+    <string name="strength_weak">WEAK</string>
+    <string name="strength_clear">CLEAR</string>
+    <string name="strength_strong">STRONG</string>
+
+    <string name="dir_n">N</string>
+    <string name="dir_ne">NE</string>
+    <string name="dir_e">E</string>
+    <string name="dir_se">SE</string>
+    <string name="dir_s">S</string>
+    <string name="dir_sw">SW</string>
+    <string name="dir_w">W</string>
+    <string name="dir_nw">NW</string>
+
+    <string name="paused">SURVEY PAUSED</string>
+    <string name="pause_body">Orchard %1$d · %2$d charges left · %3$d of 5 varieties named.</string>
+
+    <string name="notebook_title">SURVEY LOG</string>
+    <string name="notebook_wind">CURRENT WIND</string>
+    <string name="notebook_shift">WIND SHIFTS IN %1$d READINGS</string>
+    <string name="notebook_empty">NO BEARINGS YET · TAKE A READING</string>
+    <string name="stale_wind">STALE WIND</string>
+
+    <string name="result_win">ORCHARD CATALOGUED</string>
+    <string name="result_strikes">TRAIL RUINED</string>
+    <string name="result_charges">SCENT RAN OUT</string>
+    <string name="result_cold">ORCHARD WENT COLD</string>
+    <string name="result_sub">%1$d OF 5 VARIETIES NAMED</string>
+
+    <string name="rules_title">FIELD RULES</string>
+    <string name="rule_walk_title">WALK AND READ</string>
+    <string name="rule_walk_body">Choose a plot, then press the survey button. The needle swings to the strongest aroma nearby and the arc shows its strength. Each reading costs one charge.</string>
+    <string name="rule_wind_title">SUBTRACT THE WIND</string>
+    <string name="rule_wind_body">The survey log prints the wind bend in degrees. The true bearing is the printed one minus that bend. The wind shifts every few readings.</string>
+    <string name="rule_blend_title">TREES BLEND</string>
+    <string name="rule_blend_body">Nearby trees add their scents together, so one bearing can point between two trees. Read from far apart plots and cross the bearings.</string>
+    <string name="rule_retrace_title">DO NOT RETRACE</string>
+    <string name="rule_retrace_body">A reading beside a plot you already read is a cold trail: two charges and one strike. Three strikes end the survey.</string>
+    <string name="legend_title">ROYAL VARIETIES</string>
+
+    <string name="settings_title">SURVEY OPTIONS</string>
+    <string name="settings_note">CHANGES APPLY FROM THE NEXT ORCHARD</string>
+    <string name="opt_bearing">BEARING UNITS</string>
+    <string name="opt_bearing_hint">Show bearings as compass points or as degrees.</string>
+    <string name="opt_points">POINTS</string>
+    <string name="opt_degrees">DEGREES</string>
+    <string name="opt_grid">GRID LABELS</string>
+    <string name="opt_grid_hint">Print the plot name inside every square.</string>
+    <string name="opt_size">ORCHARD SIZE</string>
+    <string name="opt_size_hint">Royal orchards are wider and carry more charges.</string>
+    <string name="opt_small">SMALL 5x5</string>
+    <string name="opt_royal">ROYAL 6x6</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+
+    <string name="variety_crown_apple">CROWN APPLE</string>
+    <string name="variety_amber_pear">AMBER PEAR</string>
+    <string name="variety_plum_royale">PLUM ROYALE</string>
+    <string name="variety_green_fig">GREEN FIG</string>
+    <string name="variety_sun_apricot">SUN APRICOT</string>
+
+    <string name="cd_pause">Pause the survey</string>
+    <string name="cd_home">Orchard crest</string>
+</resources>
